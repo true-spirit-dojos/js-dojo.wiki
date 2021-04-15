@@ -9,7 +9,7 @@
 - [Destructuring - Solution](https://jsitor.com/f2GItd4Dz)
 
 # Objekt-orientierte Programmierung
-- [Canvas Exercise - Solution](https://jsitor.com/lv18XM2m8)
+- [Canvas Exercise - Solution](https://stackblitz.com/edit/solution-canvas)
 
 # Parallele Programmierung
 - [IMDB Revisited - Solution](https://jsitor.com/eU3HYGE7f)
