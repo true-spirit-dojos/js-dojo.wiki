@@ -1,6 +1,6 @@
 # Übungen
 
-* [Canvas Exercise](https://jsitor.com/n28KgKEK1)  
+* [Canvas Exercise](https://stackblitz.com/edit/exercise-canvas)
 🇬🇧 implement classes `Rectangle` and `Circle` by extending `Shape` and with suitable `makePath` method
   - **Rectangle**
     - constructor takes params: (x, y, width, height), where x,y are the coordinates of the top-left corner
