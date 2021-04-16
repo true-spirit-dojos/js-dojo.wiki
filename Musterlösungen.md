@@ -12,5 +12,5 @@
 - [Canvas Exercise - Solution](https://stackblitz.com/edit/solution-canvas)
 
 # Parallele Programmierung
-- [IMDB Revisited - Solution](https://jsitor.com/eU3HYGE7f)
-- [IMDB Reloaded - Solution](https://jsitor.com/_5gX2djzW)
+- [IMDB Revisited - Solution](https://stackblitz.com/edit/imdb-revisited-solution)
+- [IMDB Reloaded - Solution](https://stackblitz.com/edit/imdb-reloaded-solution)
