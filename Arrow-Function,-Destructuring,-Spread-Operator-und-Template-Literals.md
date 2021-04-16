@@ -3,10 +3,10 @@
 * [Arrow Function und Template Literals](https://stackblitz.com/edit/exercise-arrow-functions)  
 Erstelle eine möglichst kurze Arrow Function mit dem Namen „textGenerator“ die den Übergabeparameter um die 3 Zeichen  „+++“ am Anfang und am Ende ergänzt.
 
-* [Spread Operator](https://stackblitz.com/edit/exercise-spread-operator-function-1)  
+* [Spread Operator](https://stackblitz.com/edit/exercise-spread-operator-1)  
 Rufe die Funktion fillScoreBoard mit den Daten aus dataFields auf. 
 
-* [Spread Operator](https://stackblitz.com/edit/exercise-spread-operator-function-2)  
+* [Spread Operator](https://stackblitz.com/edit/exercise-spread-operator-2)  
 Vereinfache das zusammenführen der Objekte `obj1` und `obj2` in das Objekt `train` so gut wie möglich. 
 
 * [Destructuring](https://stackblitz.com/edit/exercise-destructoring)  
