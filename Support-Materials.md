@@ -37,7 +37,7 @@ c) Ihr habt meine Neugier geweckt, ich kann es mir vorstellen, zukünftig ein Ja
 d) Ich werde vorerst mit meinem bisherigen Handwerkzeug (Java, Python, C/C++, ...) weiter machen.
 
 # Code
-[Divide into Groups](https://jsitor.com/EugbW9uS1)
+[Divide into Groups](https://stackblitz.com/edit/divide-into-groups)
 
 # Backup Rooms
 - [rooms[6]](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MzM4MjM5NzItNTRhNi00YTNjLTg3OWMtM2VmMjUxMmYwMmRk%40thread.v2/0?context=%7b%22Tid%22%3a%22a1a72d9c-49e6-4f6d-9af6-5aafa1183bfd%22%2c%22Oid%22%3a%225dc2811e-9f89-4245-9cf3-8c591ffbfc44%22%7d)
