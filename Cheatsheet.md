@@ -72,7 +72,7 @@ console.log(...args); //Hallo Welt !
 const obj1 = {a: 'a', b: 'b'};
 const obj2 = {...obj1, c: 'c'};
 
-console.log(obj2)  // {a: 'a', b: 'b', c: 'a'}
+console.log(obj2)  // {a: 'a', b: 'b', c: 'c'}
 ```
 
 ## Destructuring and rest
