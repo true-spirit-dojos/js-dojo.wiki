@@ -11,17 +11,6 @@ a) JavaScript ist entstanden als Sprache für Web Designers und Teilzeit Program
 b) Die erste Version von JavaScript wurde in nur 7 Tagen eigenhändig von Brendan Eich entworfen.\
 c) Die Motivation für die Erzeugung der Sprache war es, Java von der Markt zu verdrängen.
 
-JavaScript ist jünger als Java (nach Erscheinungsdatum), aber um wie viel jünger?\
-a) 6 Monate, 11 Tage\
-b) 9 Monate, 12 Tage\
-c) 2 Jahre, 1 Monat, 22 Tage
-
-# Plain Vanilla
-
-Ist das gezeigte JavaScript Beispiel valider Java Code?\
-a) Ja\
-b) Nein
-
 # Parallele Programmierung
 Ist JavaScript:\
 a) Single-Threaded\
